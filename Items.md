@@ -40,7 +40,7 @@ Similar to a banana bunch, but creates a 3x3 square.
 | Damage Lingering Mushroom  | 0  | 0.4  | 4  |
 | Slowness Lingering Mushroom  | 0  | 0.6  | 3  |
 | Bullet Bill  | 1  | 1  | 4  |
-| Blooper  | 0.3 | 0.5  | 4  |
+| Blooper  | 0.6 | 1  | 4  |
 | Lightning  | 0.9 | 1  | 5  |
 | Banana Bunch  | 0  | 0.5 | 5  |
 | Big Banana Bunch  | 0.2  | 0.4  | 3  |
