@@ -1,4 +1,6 @@
-## List of Items
+# Overview
+Items are special objects that can aid the user, or harm other racers in some way. Items have a chance to be given out when a racer passes an even-numbered checkpoint. All items are activated by right-clicking, some will be thrown onto the track, and others will be used directly when activated. 
+# List of Items
 ### Speed Shake
 Right-click to get a small burst of speed. The bottle is consumed on usage.
 ### Splash Poison Mushroom
