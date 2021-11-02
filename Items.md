@@ -45,4 +45,14 @@ Similar to a banana bunch, but creates a 3x3 square.
 | Banana Bunch  | 0  | 0.5 | 5  |
 | Big Banana Bunch  | 0.6  | 1  | 3  |
 
+## Sounds
+
+* Item Obtained (Any): /playsound minecraft:block.amethyst_block.place ambient @p ~ ~ ~ 100
+* Item Obtained (Blue Shell, Lightning, Bullet Bill, or Big Banana Bunch): /playsound minecraft:block.amethyst_block.chime ambient @p ~ ~ ~ 100 1
+* Bullet Bill (Use): /playsound minecraft:item.elytra.flying ambient @p ~ ~ ~ 100 2
+* Bullet Bill (Done): /playsound minecraft:item.armor.equip_netherite ambient @p ~ ~ ~ 100 0.7
+* Any Throwable (Use): /playsound minecraft:entity.experience_bottle.throw ambient @p ~ ~ ~ 100 1
+* Blooper (Use): /playsound minecraft:entity.squid.ambient ambient @p ~ ~ ~ 100 2
+* Blooper (Get Blindness): /playsound minecraft:entity.squid.squirt ambient @p ~ ~ ~ 100 2
+* Blue Shell (Use): /playsound minecraft:entity.spider.ambient ambient @p ~ ~ ~ 100 0.5
 
