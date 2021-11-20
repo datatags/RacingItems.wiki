@@ -29,6 +29,10 @@ Right-click to strike all other racers with a bolt of lightning. Deals damage an
 Right-click to throw a banana bunch. A 2x2 square of bananas are placed down, slowing down all racers who run over it. Is removed from the track after 1 minute of being placed down.
 ### Big Banana Bunch
 Similar to a banana bunch, but creates a 3x3 square.
+### Blue Shell
+Right-click to throw a blue shell. The racer in first gets launched into the air, and slows down a bit.
+### Boo
+Right-click to release Boo, who will steal a random item from a random racer. If there are no other items other than the users, a random item will be given instead.
 
 ## Item Probability Table
 
@@ -44,6 +48,8 @@ Similar to a banana bunch, but creates a 3x3 square.
 | Lightning  | 0.9 | 1  | 5  |
 | Banana Bunch  | 0  | 0.5 | 5  |
 | Big Banana Bunch  | 0.6  | 1  | 3  |
+| Blue Shell | - | - | - |
+| Boo | - | - | - |
 
 ## Sounds
 
