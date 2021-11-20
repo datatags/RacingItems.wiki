@@ -48,7 +48,7 @@ Right-click to release Boo, who will steal a random item from a random racer. If
 | Lightning  | 0.9 | 1  | 5  |
 | Banana Bunch  | 0  | 0.5 | 5  |
 | Big Banana Bunch  | 0.6  | 1  | 3  |
-| Blue Shell | - | - | - |
+| Blue Shell | 0.25 | 0.75 | - |
 | Boo | - | - | - |
 
 ## Sounds
