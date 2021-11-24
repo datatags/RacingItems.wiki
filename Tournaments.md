@@ -21,4 +21,6 @@ Tournaments are special events that can occur during set periods of time, and of
 * `items`: Uses clickable chat messages for adding/removing items allowed for use in the race.
 * `forceitems [bool]`: Whether `items` option bypasses item place settings.
 * `antigravity [bool]`: Changes whether horses have permanent slow falling.
-* `bombs [bool]`: Changes whether bombs rain around checkpoints
+* `bombs [bool]`: Changes whether bombs rain around checkpoints.
+* `races`: Uses a clickable list to change what races this tournament applies to.
+* `stop`: Un-schedules the current tournament.
