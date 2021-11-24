@@ -12,10 +12,12 @@ Tournaments are special events that can occur during set periods of time, and of
 
 # Plugin specifications
 
+[bool] means it's optional but accepts parameters true, false, on, off. When not present, toggles current value.
 /tournament has subcommands:
 * `start <start time> <duration>`: Schedules a tournament. <start time> in format mm/dd-hh:mm. <duration> an integer, in minutes.
 * `configure`: Sends chat messages with clickable text that set all available properties when clicked. Uses Conversations API?
-* `frantic [on|off|true|false]`: If no args, toggles frantic mode, otherwise sets frantic mode to provided value. Frantic gives 3x items and ignores placement.
-* `forceitems`: Uses clickable chat messages for adding/removing items.
-* `antigravity [on|off|true|false]`: Same as frantic but changes whether horses have permanent slow falling.
-* `bombs [on|off|true|false]`: Same as frantic but changes whether bombs rain around checkpoints
+* `frantic [bool]`: Changes whether frantic mode is enabled. Frantic gives 3x items and ignores placement.
+* `items`: Uses clickable chat messages for adding/removing items allowed for use in the race.
+* `forceitems [bool]`: Whether `items` option bypasses item place settings.
+* `antigravity [bool]`: Changes whether horses have permanent slow falling.
+* `bombs [bool]`: Changes whether bombs rain around checkpoints
