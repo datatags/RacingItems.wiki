@@ -12,7 +12,8 @@ Tournaments are special events that can occur during set periods of time, and of
 
 # Plugin specifications
 
-[bool] means it's optional but accepts parameters true, false, on, off. When not present, toggles current value.
+`[bool]` means it's optional but accepts parameters true, false, on, off. When not present, toggles current value.
+
 /tournament has subcommands:
 * `start <start time> <duration>`: Schedules a tournament. <start time> in format mm/dd-hh:mm. <duration> an integer, in minutes.
 * `configure`: Sends chat messages with clickable text that set all available properties when clicked. Uses Conversations API?
