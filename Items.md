@@ -61,4 +61,6 @@ Right-click to release Boo, who will steal a random item from the racer in front
 * Blooper (Use): /playsound minecraft:entity.squid.ambient ambient @p ~ ~ ~ 100 2
 * Blooper (Get Blindness): /playsound minecraft:entity.squid.squirt ambient @p ~ ~ ~ 100 2
 * Blue Shell (Use): /playsound minecraft:entity.spider.ambient ambient @p ~ ~ ~ 100 0.5
+* Boo (Use): /minecraft:playsound minecraft:entity.ghast.scream ambient @p ~ ~ ~ 100 0.5
+* Boo (Steal Item): /minecraft:playsound minecraft:entity.ghast.warn ambient @p ~ ~ ~ 100 1.5
 
