@@ -49,7 +49,7 @@ Right-click to release Boo, who will steal a random item from the racer in front
 | Banana Bunch  | 0  | 0.5 | 5  |
 | Big Banana Bunch  | 0.6  | 1  | 3  |
 | Blue Shell | 0.25 | 0.75 | 3 |
-| Boo | - | - | - |
+| Boo | 0.25 | 0.65 | 3 |
 
 ## Sounds
 
