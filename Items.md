@@ -32,7 +32,7 @@ Similar to a banana bunch, but creates a 3x3 square.
 ### Blue Shell
 Right-click to throw a blue shell. The racer in first gets launched into the air, and slows down a bit.
 ### Boo
-Right-click to release Boo, who will steal a random item from a random racer. If there are no other items other than the users, a random item will be given instead.
+Right-click to release Boo, who will steal a random item from the racer in front of them. If there are no other items other than the users, a random item will be given instead (regardless of positioning). Only one Boo may be in play at one time. The Boo also gives invisibility and soulspeed for 10 seconds.
 
 ## Item Probability Table
 
