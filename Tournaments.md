@@ -1,7 +1,7 @@
 Tournaments are special events that can occur during set periods of time, and offer different ways to race with items. 
 
 # Settings
-* **Frantic Items**(True/False): Checkpoints that give racers an item now give 3 and ignores positioning.
+* **Frantic Items**(True/False): Checkpoints that give racers an item now give 3 and ignores positioning. Racers can also hold all 9 hotbar slots with items.
 * **ForceItem**(list): Only items in a special list will be obtainable. 
 * **Allowed Items**: Specifies which items are allowed to be earned in a given track. 
 * **Anti-Gravity Mode**: Slow fall time!
