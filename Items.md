@@ -44,7 +44,7 @@ Right-click to release Boo, who will steal a random item from the racer in front
 | Damage Lingering Mushroom  | 0  | 0.4  | 4  |
 | Slowness Lingering Mushroom  | 0  | 0.6  | 3  |
 | Bullet Bill  | 1  | 1  | 4  |
-| Blooper  | 0.6 | 1  | 4  |
+| Blooper  | 0.6 | 1  | 2  |
 | Lightning  | 0.9 | 1  | 5  |
 | Banana Bunch  | 0  | 0.5 | 5  |
 | Big Banana Bunch  | 0.6  | 1  | 3  |
